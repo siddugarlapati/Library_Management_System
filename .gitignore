@@ -18,3 +18,7 @@ __pycache__/
 .DS_Store
 Thumbs.db
 npm-debug.log*
+
+.venv/
+local.sqlite3
+local.sqlite3-*
